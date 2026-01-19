@@ -13,6 +13,7 @@ function Post() {
   const isAuthor = post && userData ? post.userId === userData.$id : false;
 
   console.log("this is post", post);
+  console.log("isAuthor", isAuthor, "userData", userData.$id);
 
   useEffect(() => {
     if (slug) {

@@ -35,7 +35,7 @@ function PostForm({ post }) {
         ? await dbService.uploadfile(data.image[0])
         : null;
       console.log("this is file ", file);
-
+      console.log("at creation", userData.$id);
       const dbPost = await dbService.createPost({
         ...data,
         featuredImage: file?.$id,
