@@ -4,7 +4,7 @@ import Container from "../components/container/Container";
 import Logoutbtn from "./header/Logoutbtn";
 import Logo from "./Logo";
 import Button from "./Button";
-import Input from "./inputForm";
+import Input from "./InputForm";
 import Signup from "./Signup";
 import SelectComponent from "../components/Select";
 import RTE from "./RTE";
