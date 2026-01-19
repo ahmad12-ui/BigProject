@@ -2,7 +2,7 @@ import Header from "./header/Header";
 import Footer from "./footer/footer";
 import Container from "../components/container/Container";
 import Logoutbtn from "./header/Logoutbtn";
-import Logo from "./logo";
+import Logo from "./Logo";
 import Button from "./Button";
 import Input from "./inputForm";
 import Signup from "./Signup";
